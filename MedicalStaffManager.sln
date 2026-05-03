@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.4.11626.88
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Domain", "Domain", "{F24FA1E4-7154-4264-B6AA-08957B5411AF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{75956405-092C-4881-8E3F-B603A9D41E0C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MedicalStaffManager", "UI\MedicalStaffManager\MedicalStaffManager.csproj", "{BD7A2A3D-4E65-4AED-24E5-367D011C0401}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UI", "UI", "{9AC95BF8-8C28-4AAC-B027-5407821E07FC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MedicalStaffManager.Domain", "Domain\MedicalStaffManager.Domain\MedicalStaffManager.Domain.csproj", "{56AECA1A-1F97-4544-BC83-9FD92D39E320}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MedicalStaffManager.Services", "Services\MedicalStaffManager.Services\MedicalStaffManager.Services.csproj", "{BB5CA69E-A59D-49A6-8617-8AAC95A1E9B6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MedicalStaffManager.DAL", "Services\MedicalStaffManager.DAL\MedicalStaffManager.DAL.csproj", "{781125D9-F2DC-40C8-9D69-B800065C0FE3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{C4426EAF-038E-480E-BAB8-F03BA2F59579}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MedicalStaffManager.ConsoleTest", "Tests\MedicalStaffManager.ConsoleTest\MedicalStaffManager.ConsoleTest.csproj", "{F8511FE0-3BED-4D72-B09E-E7848834158B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD7A2A3D-4E65-4AED-24E5-367D011C0401}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD7A2A3D-4E65-4AED-24E5-367D011C0401}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD7A2A3D-4E65-4AED-24E5-367D011C0401}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD7A2A3D-4E65-4AED-24E5-367D011C0401}.Release|Any CPU.Build.0 = Release|Any CPU
+		{56AECA1A-1F97-4544-BC83-9FD92D39E320}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56AECA1A-1F97-4544-BC83-9FD92D39E320}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56AECA1A-1F97-4544-BC83-9FD92D39E320}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56AECA1A-1F97-4544-BC83-9FD92D39E320}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BB5CA69E-A59D-49A6-8617-8AAC95A1E9B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB5CA69E-A59D-49A6-8617-8AAC95A1E9B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB5CA69E-A59D-49A6-8617-8AAC95A1E9B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB5CA69E-A59D-49A6-8617-8AAC95A1E9B6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{781125D9-F2DC-40C8-9D69-B800065C0FE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{781125D9-F2DC-40C8-9D69-B800065C0FE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{781125D9-F2DC-40C8-9D69-B800065C0FE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{781125D9-F2DC-40C8-9D69-B800065C0FE3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F8511FE0-3BED-4D72-B09E-E7848834158B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8511FE0-3BED-4D72-B09E-E7848834158B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8511FE0-3BED-4D72-B09E-E7848834158B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8511FE0-3BED-4D72-B09E-E7848834158B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BD7A2A3D-4E65-4AED-24E5-367D011C0401} = {9AC95BF8-8C28-4AAC-B027-5407821E07FC}
+		{56AECA1A-1F97-4544-BC83-9FD92D39E320} = {F24FA1E4-7154-4264-B6AA-08957B5411AF}
+		{BB5CA69E-A59D-49A6-8617-8AAC95A1E9B6} = {75956405-092C-4881-8E3F-B603A9D41E0C}
+		{781125D9-F2DC-40C8-9D69-B800065C0FE3} = {75956405-092C-4881-8E3F-B603A9D41E0C}
+		{F8511FE0-3BED-4D72-B09E-E7848834158B} = {C4426EAF-038E-480E-BAB8-F03BA2F59579}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5637B250-F477-4662-9EAB-B1888AD8AE4D}
+	EndGlobalSection
+EndGlobal

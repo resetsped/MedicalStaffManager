@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Domain\MedicalStaffManager.Domain\MedicalStaffManager.Domain.csproj" />
+    <ProjectReference Include="..\..\Services\MedicalStaffManager.Services\MedicalStaffManager.Services.csproj" />
+  </ItemGroup>
+</Project>
